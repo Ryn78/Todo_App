@@ -1,6 +1,6 @@
-Update the OS
-add a new member
-walkMaster Python
-SleepDo the work
-Add
-Last
+Walk slower
+Python Code
+Run faster
+Sleep tight
+Eat less
+
