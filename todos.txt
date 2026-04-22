@@ -1,11 +1,6 @@
-add a new player
 Update the OS
 add a new member
-Reworkadd lastly
 walkMaster Python
 SleepDo the work
-RunDo the work
-MoveSleepLast todo
-
 Add
 Last
